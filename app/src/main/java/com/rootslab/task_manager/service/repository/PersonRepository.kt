@@ -2,6 +2,7 @@ package com.rootslab.task_manager.service.repository
 
 import android.content.Context
 import com.rootslab.task_manager.service.model.PersonModel
+import com.rootslab.task_manager.service.repository.remote.PersonService
 import com.rootslab.task_manager.service.repository.remote.RetrofitClient
 import retrofit2.Response
 
